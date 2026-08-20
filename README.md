@@ -1,7 +1,7 @@
 ![Banner Rosana](./RoseBanner.png)
 
  
-# Rosana Silva ✦
+ ✦
 
  Engenharia de Software & Desenvolvimento 💻
 
