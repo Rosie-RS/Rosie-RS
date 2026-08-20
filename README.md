@@ -1,3 +1,8 @@
+<p align="center">
+<img scr="RoseBanner.png" width="100%>
+ </p>
+---
+ 
 # Rosana Silva ✦
 
  Engenharia de Software & Desenvolvimento 💻
