@@ -21,6 +21,6 @@ Tenho interesse em desenvolvimento de software, especialmente em conhecer difere
 
 ---
 
-*currently turning ideias em código (e alguns erros de compilação)* 🦆
+*transformando ideias em código (e alguns erros de compilação)* 🦆
 
 ---
